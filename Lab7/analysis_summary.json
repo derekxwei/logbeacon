@@ -1,0 +1,11 @@
+{
+  "dataset": "class SSH authentication sample",
+  "model": "qwen3-coder-next",
+  "entries_assessed": 25,
+  "labels": {
+    "BENIGN": 16,
+    "SUSPICIOUS": 8,
+    "MALICIOUS": 1
+  },
+  "note": "Aggregate of the verified live run; raw log entries and per-entry model responses are retained locally."
+}
