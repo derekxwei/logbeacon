@@ -31,7 +31,7 @@ The tests use a fake model and need no server. The GitHub Actions workflow runs 
 
 ## Included evidence and limits
 
-The command-line run on December 2, 2026 used the class GPUStack endpoint, explicitly selected `qwen3-coder-next`, and assessed 25 entries from `ssh_auth_log.txt`. It classified 16 BENIGN, 8 SUSPICIOUS, and 1 MALICIOUS. It wrote `triage_results.csv`, `triage_results.json`, and `detection_rule.yml`. The CSV and JSON are retained locally because their raw log details have not been fully reviewed for public release. The example Sigma rule is experimental and needs validation against the log schema and target backend. A prompt guard marks logs as untrusted data, but it does not prove resistance to prompt injection; the Lab 6 trial classified the injection as SUSPICIOUS in both guarded and unguarded paths.
+The command-line run on December 2, 2026 used the class GPUStack endpoint, explicitly selected `qwen3-coder-next`, and assessed 25 entries from `ssh_auth_log.txt`. It classified 16 BENIGN, 8 SUSPICIOUS, and 1 MALICIOUS. It wrote `triage_results.csv`, `triage_results.json`, and `detection_rule.yml`. The public `analysis_summary.json` contains the verified aggregate counts. The per-entry CSV and JSON are retained locally because they contain raw log details. The example Sigma rule is experimental and needs validation against the log schema and target backend. A prompt guard marks logs as untrusted data, but it does not prove resistance to prompt injection; the Lab 6 trial classified the injection as SUSPICIOUS in both guarded and unguarded paths.
 
 ## License
 
