@@ -43,3 +43,9 @@ The model may misclassify entries or obey instructions hidden in log text. Delim
 ## License
 
 MIT. See `LICENSE`.
+
+---
+
+## Lab 7 CLI capstone
+
+The standalone [LogBeacon command-line tool](Lab7/logtriage.py) combines the earlier notebook work into a tested Python program. [Setup and limitations](Lab7/README.md), [screenshot demo](Lab7/DEMO.md), and an experimental [generated Sigma rule](Lab7/detection_rule.yml) are in `Lab7/`. The GitHub Actions workflow runs the offline tests and Semgrep scan on each push.

@@ -1,0 +1,15 @@
+title: SSH Authentication Failure
+status: experimental
+description: Detects failed SSH authentication attempts as reported by the sshd service in syslog.
+logsource:
+  product: linux
+  service: syslog
+detection:
+  selection:
+    message|contains: 'Failed password'
+  condition: selection
+falsepositives:
+  - Legitimate user entering wrong password
+  - Automated brute-force attacks
+  - Misconfigured SSH clients
+level: medium
