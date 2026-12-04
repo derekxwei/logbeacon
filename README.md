@@ -24,8 +24,6 @@ The documented December 2, 2026 run assessed 25 SSH authentication log entries: 
 - [Windows Security event sampler](LogBeacon.ipynb): samples one event from each of up to 20 event IDs and asks a Qwen Coder endpoint for a triage label. Its [sanitized assessment](assessment.md) describes the recorded run.
 - [Structured log triage notebook](Lab6/LogBeacon_Lab6.ipynb): processes up to 200 text entries, records JSON labels, and requests a Sigma rule. Its [recorded aggregate results](Lab6/results_summary.json) cover 200 entries; a single injection trial was labeled SUSPICIOUS under both prompts.
 
-The project began as ISC-2083 coursework and was developed into this CLI portfolio artifact. The notebooks and `Lab7/` directory retain their original names so existing links and evidence remain traceable.
-
 ## Security and license
 
-Treat model output and log content as untrusted. Do not commit API keys, raw logs, or notebook outputs containing private event details. MIT licensed; see [LICENSE](LICENSE).
+Treat model output and log content as untrusted. Do not commit API keys, raw logs, or notebook outputs containing private event details. MIT licensed; see [LICENSE](Lab7/LICENSE).
