@@ -1,6 +1,6 @@
 # LogBeacon demonstration
 
-Demonstration: the assignment accepts clear screenshots instead of a 2 to 3 minute recording. The screenshots below show the live CLI run and its checks. The API key is not shown.
+The screenshots below document a live CLI run and its checks. The API key is not shown.
 
 LogBeacon classifies SSH authentication log entries, saves structured results, and drafts a Sigma rule for analyst review. A useful next improvement is validating generated rules against a known log schema and test events.
 
