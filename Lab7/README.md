@@ -6,7 +6,7 @@ LogBeacon is a command-line tool for preliminary security log triage. It sends l
 
 Python 3.9 or newer, the packages in `requirements.txt`, and access to an authorized OpenAI-compatible model endpoint. The offline tests need no endpoint or API key.
 
-Supply an authorized text log as the CLI input. The class `ssh_auth_log.txt` used for the demonstration is kept out of the public repository.
+Supply an authorized text log as the CLI input. The `ssh_auth_log.txt` used for the documented demonstration is kept out of the public repository.
 
 ## Setup and run
 
@@ -18,7 +18,7 @@ python logtriage.py --help
 python logtriage.py --input ssh_auth_log.txt --limit 25 --output results.csv --json results.json --rule sigma --rule-out rule.yml
 ```
 
-Set the variables in your current terminal. Never paste a real key into a repository file, screenshot, or screen recording. `--max-workers` accepts 1 through 4 to limit concurrent calls to the shared class endpoint.
+Set the variables in your current terminal. Never paste a real key into a repository file, screenshot, or screen recording. `--max-workers` accepts 1 through 4 to limit concurrent requests to the model endpoint.
 
 ## Verify
 
@@ -31,7 +31,7 @@ The tests use a fake model and need no server. The GitHub Actions workflow runs 
 
 ## Included evidence and limits
 
-The command-line run on December 2, 2026 used the class GPUStack endpoint, explicitly selected `qwen3-coder-next`, and assessed 25 entries from `ssh_auth_log.txt`. It classified 16 BENIGN, 8 SUSPICIOUS, and 1 MALICIOUS. It wrote `triage_results.csv`, `triage_results.json`, and `detection_rule.yml`. The public `analysis_summary.json` contains the verified aggregate counts. The per-entry CSV and JSON are retained locally because they contain raw log details. The example Sigma rule is experimental and needs validation against the log schema and target backend. A prompt guard marks logs as untrusted data, but it does not prove resistance to prompt injection; the Lab 6 trial classified the injection as SUSPICIOUS in both guarded and unguarded paths.
+The command-line run on December 2, 2026 used a GPUStack endpoint, explicitly selected `qwen3-coder-next`, and assessed 25 entries from `ssh_auth_log.txt`. It classified 16 BENIGN, 8 SUSPICIOUS, and 1 MALICIOUS. It wrote `triage_results.csv`, `triage_results.json`, and `detection_rule.yml`. The public `analysis_summary.json` contains the verified aggregate counts. The per-entry CSV and JSON are retained locally because they contain raw log details. The example Sigma rule is experimental and needs validation against the log schema and target backend. A prompt guard marks logs as untrusted data, but it does not prove resistance to prompt injection; the documented injection trial classified the injection as SUSPICIOUS in both guarded and unguarded paths.
 
 ## License
 
